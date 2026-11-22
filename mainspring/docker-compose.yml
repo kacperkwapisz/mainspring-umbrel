@@ -12,7 +12,7 @@ services:
       PROXY_AUTH_WHITELIST: "/v1,/v1/*,/v0/management/*,/mcp,/health,/docs,/docs/*,/llms.txt,/llms-full.txt,/assets/*"
 
   server:
-    image: ghcr.io/kacperkwapisz/mainspring:1.8.3@sha256:d2fa2efd7384818bd22c73f8b0ee336c9e579ecfc6771860c44a1931d613c577
+    image: ghcr.io/kacperkwapisz/mainspring:1.9.0@sha256:fad9a2404ab4fedbdd7280a47f82d42a43adae9972e553036428cff5a4d1db58
     user: "1000:1000"
     init: true
     restart: on-failure
