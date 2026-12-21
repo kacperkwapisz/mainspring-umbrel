@@ -2,7 +2,7 @@ manifestVersion: 1
 id: mainspring
 category: ai
 name: Mainspring
-version: "1.12.2"
+version: "1.13.1"
 tagline: One endpoint for all your AI subscriptions
 icon: https://raw.githubusercontent.com/kacperkwapisz/mainspring/main/assets/icon.svg
 description: >-
@@ -28,9 +28,10 @@ description: >-
   Using subscriptions through a proxy may be against a provider's terms. Use
   your own accounts, for your own work.
 releaseNotes: >-
-  Responses requests with a plain-text input now work on Codex accounts, where
-  they used to fail with "invalid request". Claude accounts present as Claude
-  Code 2.1.346.
+  Claude Opus 5.6 and Sonnet 5.6, with their prices for the meter. Claude Code
+  and other MCP apps can generate and edit images on your ChatGPT plans with
+  the new generate_image tool, which answers with a signed link to each
+  picture. Settings → Web tools is now Settings → MCP tools.
 developer: Kacper Kwapisz
 website: https://github.com/kacperkwapisz/mainspring
 repo: https://github.com/kacperkwapisz/mainspring
