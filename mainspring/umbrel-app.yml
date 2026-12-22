@@ -2,7 +2,7 @@ manifestVersion: 1
 id: mainspring
 category: ai
 name: Mainspring
-version: "1.13.1"
+version: "1.14.0"
 tagline: One endpoint for all your AI subscriptions
 icon: https://raw.githubusercontent.com/kacperkwapisz/mainspring/main/assets/icon.svg
 description: >-
@@ -28,10 +28,10 @@ description: >-
   Using subscriptions through a proxy may be against a provider's terms. Use
   your own accounts, for your own work.
 releaseNotes: >-
-  Claude Opus 5.6 and Sonnet 5.6, with their prices for the meter. Claude Code
-  and other MCP apps can generate and edit images on your ChatGPT plans with
-  the new generate_image tool, which answers with a signed link to each
-  picture. Settings → Web tools is now Settings → MCP tools.
+  Share your usage as a picture. Share on the Meter draws a calendar of your
+  last 30 days, 90 days or year, to copy or download as a PNG. Your accounts,
+  keys and address are never in it. Copying needs HTTPS, so on umbrel.local
+  use Download.
 developer: Kacper Kwapisz
 website: https://github.com/kacperkwapisz/mainspring
 repo: https://github.com/kacperkwapisz/mainspring
